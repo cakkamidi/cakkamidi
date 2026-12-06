@@ -9,41 +9,41 @@ Backend engineer in **Bandung, Indonesia**. I build ERP, POS and operations syst
 
 #### Selected work, most impactful first
 
-Company code is private, so these are redrawn UI mockups with sample data. Click a preview to open it.
+Company code is private, so these are redrawn UI mockups with sample data. Click a preview to open the case study; most of the mockups there are interactive.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/cakkamidi/field-sales-portal-mockup"><img src="previews/field-sales-portal.png" alt="Field sales and distribution portal"></a><br>
+<a href="https://cakkamidi.github.io/projects/field-sales-portal.html"><img src="previews/field-sales-portal.png" alt="Field sales and distribution portal"></a><br>
 <b>Field sales &amp; distribution portal</b> · Stamps<br>
 <sub>Django · stock advance approvals, sales bonuses, faster reports. 103 commits.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/cakkamidi/fnb-ordering-pos-mockup"><img src="previews/ordering-platform.png" alt="F&amp;B ordering and POS platform"></a><br>
+<a href="https://cakkamidi.github.io/projects/ordering-platform.html"><img src="previews/ordering-platform.png" alt="F&amp;B ordering and POS platform"></a><br>
 <b>F&amp;B ordering &amp; POS platform</b> · Stamps<br>
 <sub>Django · payment gateway webhooks, Oracle Simphony POS sync, catalog tools.</sub>
 </td>
 </tr>
 <tr>
 <td valign="top">
-<a href="https://github.com/cakkamidi/whatsapp-team-inbox-mockup"><img src="previews/team-inbox.png" alt="WhatsApp team inbox"></a><br>
+<a href="https://cakkamidi.github.io/projects/team-inbox.html"><img src="previews/team-inbox.png" alt="WhatsApp team inbox"></a><br>
 <b>WhatsApp team inbox</b> · my agency<br>
-<sub>Laravel + Livewire · many numbers in one inbox on the Cloud API. Built solo.</sub>
+<sub>Laravel + Livewire · every WhatsApp number in its own tab, on the Cloud API. Built solo.</sub>
 </td>
 <td valign="top">
-<a href="https://github.com/cakkamidi/dealership-erp-mockup"><img src="previews/dealership-erp.png" alt="Dealership workshop ERP"></a><br>
+<a href="https://cakkamidi.github.io/projects/dealership-erp.html"><img src="previews/dealership-erp.png" alt="Dealership workshop ERP"></a><br>
 <b>Dealership workshop ERP</b> · Tunas Ridean<br>
 <sub>Workshop flows, dead-stock detection, OTP consent, scheduled reports.</sub>
 </td>
 </tr>
 <tr>
 <td valign="top">
-<a href="https://github.com/cakkamidi/daa-encounter-sim-mockup"><img src="previews/daa-simulation.png" alt="Detect-and-avoid encounter simulation"></a><br>
+<a href="https://cakkamidi.github.io/projects/daa-simulation.html"><img src="previews/daa-simulation.png" alt="Detect-and-avoid encounter simulation"></a><br>
 <b>Detect-and-avoid simulation</b> · Revolution Aerospace<br>
 <sub>Python · thousands of near-miss encounters, faster than real time.</sub>
 </td>
 <td valign="top">
-<a href="https://github.com/cakkamidi/job-search-automation-mockup"><img src="previews/job-search-automation.png" alt="Job search automation"></a><br>
+<a href="https://cakkamidi.github.io/projects/job-search-automation.html"><img src="previews/job-search-automation.png" alt="Job search automation"></a><br>
 <b>Job search automation</b> · personal<br>
 <sub>Python + Apps Script · 12+ job sources into a phone-friendly sheet.</sub>
 </td>
